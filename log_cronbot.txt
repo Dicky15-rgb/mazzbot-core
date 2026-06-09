@@ -1622,3 +1622,19 @@
 [2026-06-09 14:40:28] CRON JALAN (SUPER HYBRID)
 -> Ditemukan 1 antrean pesan.
 [ID: 23504] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:45:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23510] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:50:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23516] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:55:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23522] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 15:00:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23528] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
