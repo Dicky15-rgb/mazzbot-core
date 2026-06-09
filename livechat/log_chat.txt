@@ -1,0 +1,4 @@
+2026-04-26 15:31:48 | RAW DATA: 
+2026-04-26 15:35:37 | RAW DATA: {"platform":"wa","nomor_bot":"855966058391","nomor_target":"178640910327894","nama_target":"Dicky","pesan":"Yyy","media":""}
+2026-04-26 15:35:41 | RAW DATA: {"platform":"wa","nomor_bot":"855966058391","nomor_target":"178640910327894","nama_target":"Dicky","pesan":"Bot","media":""}
+2026-04-26 15:44:32 | RAW DATA: {"platform":"wa","nomor_bot":"855966058391","nomor_target":"178640910327894","nama_target":"Dicky","pesan":"Hahahah","media":""}

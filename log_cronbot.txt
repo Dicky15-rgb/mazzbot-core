@@ -1,0 +1,1624 @@
+
+[2026-06-07 08:20:06] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23141] userbot -> Respons API: Gagal TG Userbot: Bot Telegram tidak ditemukan atau tidak aktif. | Keputusan DB: gagal
+
+[2026-06-07 08:27:46] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23142] userbot -> Respons API: Gagal TG Userbot: Bot Telegram tidak ditemukan atau tidak aktif. | Keputusan DB: gagal
+
+[2026-06-07 08:31:56] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23143] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-07 08:32:46] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23144] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 08:34:56] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23145] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 08:46:57] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23146] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 08:49:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23147] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 08:54:27] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23148] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:04:38] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23149] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:08:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23150] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:14:38] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23151] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:26:39] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23152] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:27:49] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23153] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-07 09:41:09] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23154] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:43:50] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23155] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:44:50] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23156] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:46:50] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23157] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 09:50:40] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23158] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-07 10:35:42] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23159] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 10:41:43] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23160] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 10:47:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 13 antrean pesan.
+[ID: 23161] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+[ID: 23162] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:47:43] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 11 antrean pesan.
+[ID: 23163] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23163] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23164] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23164] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:47:53] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 9 antrean pesan.
+[ID: 23165] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23165] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23165] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23166] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23166] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23166] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23167] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23167] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:48:03] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 6 antrean pesan.
+[ID: 23168] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23167] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23168] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23168] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23169] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23168] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:48:13] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 4 antrean pesan.
+[ID: 23170] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23169] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23169] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23170] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23169] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23171] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23170] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23170] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23171] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23170] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:48:23] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 2 antrean pesan.
+[ID: 23172] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23172] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23171] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23171] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23172] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23171] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23173] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23173] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23172] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23172] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23173] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23172] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23173] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23173] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23173] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:57:23] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 20 antrean pesan.
+[ID: 23174] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+[ID: 23175] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:57:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 18 antrean pesan.
+[ID: 23176] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23176] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23177] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23177] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:57:44] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 16 antrean pesan.
+[ID: 23178] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23178] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23178] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23179] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23179] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23179] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:57:54] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 14 antrean pesan.
+[ID: 23180] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23180] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23180] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23180] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23181] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23181] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23181] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23181] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:58:04] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 12 antrean pesan.
+[ID: 23182] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23182] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23182] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23182] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23182] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23183] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23183] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23183] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23183] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23183] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:58:14] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 10 antrean pesan.
+[ID: 23184] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23184] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23184] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23184] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23184] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23184] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23185] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23185] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23185] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23185] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23185] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23185] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23186] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:58:24] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 7 antrean pesan.
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23186] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23186] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23186] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23186] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23186] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23187] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:58:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 4 antrean pesan.
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23188] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23189] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 10:58:44] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 2 antrean pesan.
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23190] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23191] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23192] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+[ID: 23193] whatsapp -> Respons API: Gagal WA: Sesi Offline/Timeout | Keputusan DB: gagal
+
+[2026-06-07 11:01:14] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23194] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 11:05:04] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23195] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 11:06:44] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23196] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 11:24:55] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 2 antrean pesan.
+[ID: 23197] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+[ID: 23198] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 19:38:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23199] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 20:08:03] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 2 antrean pesan.
+[ID: 23200] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+[ID: 23201] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 20:12:13] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23202] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-07 20:27:24] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 2 antrean pesan.
+[ID: 23203] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+[ID: 23204] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-07 20:40:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23205] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-08 01:28:50] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23206] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 01:30:20] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+
+[2026-06-08 01:30:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23207] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+[ID: 23213] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 01:35:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23219] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 01:40:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23225] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 01:45:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23231] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 01:50:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23237] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 01:55:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23243] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:00:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23249] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:05:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23255] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:10:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23261] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:15:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23267] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 02:20:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23273] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:25:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23279] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 02:30:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23285] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:35:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23291] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:40:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23297] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:45:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23303] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:50:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23309] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 02:55:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23315] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:00:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23321] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 03:05:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23327] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:10:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23333] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:15:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23339] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:20:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23345] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:25:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23351] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:30:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23357] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:35:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23363] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:40:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23369] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:45:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23375] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:50:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23381] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 03:55:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23387] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 04:00:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23393] userbot -> Respons API: Gagal TG Userbot: A wait of 600 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 04:05:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23399] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 04:10:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23405] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:25:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23208] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:30:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23214] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:35:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23220] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:40:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23226] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:45:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23232] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:50:42] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23238] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 05:55:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23244] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:00:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23250] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:05:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23256] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:10:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23262] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:15:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23268] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 06:20:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23274] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:25:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23280] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 06:30:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23286] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:35:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23292] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:40:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23298] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:45:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23304] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:50:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23310] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 06:55:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23316] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:00:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23322] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 07:05:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23328] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:10:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23334] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:15:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23340] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:20:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23346] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:25:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23352] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:30:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23358] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:35:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23364] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:40:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23370] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:45:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23376] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:49:00] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 24023] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-08 07:50:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23382] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 07:55:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23388] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 08:00:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23394] userbot -> Respons API: Gagal TG Userbot: A wait of 599 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 08:05:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23400] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 08:09:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 24024] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-08 08:10:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23406] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:25:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23209] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:30:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23215] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:35:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23221] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:40:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23227] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:45:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23233] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:50:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23239] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 09:55:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23245] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:00:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23251] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:05:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23257] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:10:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23263] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:15:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23269] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 10:20:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23275] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:25:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23281] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 10:30:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23287] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:35:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23293] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:40:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23299] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:45:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23305] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:50:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23311] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 10:55:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23317] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:00:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23323] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 11:05:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23329] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:10:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23335] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:15:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23341] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:20:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23347] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:25:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23353] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:30:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23359] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:35:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23365] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:40:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23371] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:45:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23377] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:50:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23383] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 11:55:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23389] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 12:00:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23395] userbot -> Respons API: Gagal TG Userbot: A wait of 599 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 12:05:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23401] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 12:10:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23407] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:25:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23210] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:30:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23216] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:35:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23222] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:40:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23228] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:45:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23234] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:50:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23240] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 13:55:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23246] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:00:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23252] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:05:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23258] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:10:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23264] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:15:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23270] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 14:20:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23276] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:25:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23282] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 14:30:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23288] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:35:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23294] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:40:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23300] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:45:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23306] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:50:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23312] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 14:55:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23318] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:00:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23324] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 15:05:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23330] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:10:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23336] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:15:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23342] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:20:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23348] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:25:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23354] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:30:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23360] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:35:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23366] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:40:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23372] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:45:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23378] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:50:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23384] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 15:55:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23390] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 16:00:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23396] userbot -> Respons API: Gagal TG Userbot: A wait of 600 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 16:05:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23402] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 16:10:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23408] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:25:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23211] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:30:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23217] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:35:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23223] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:40:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23229] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:45:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23235] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:50:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23241] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 17:55:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23247] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:00:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23253] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:05:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23259] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:10:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23265] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:15:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23271] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 18:20:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23277] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:25:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23283] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 18:30:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23289] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:35:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23295] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:40:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23301] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:45:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23307] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:50:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23313] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 18:55:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23319] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:00:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23325] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 19:05:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23331] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:10:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23337] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:15:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23343] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:20:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23349] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:25:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23355] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:30:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23361] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:35:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23367] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:40:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23373] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:45:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23379] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:50:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23385] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 19:55:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23391] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 20:00:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23397] userbot -> Respons API: Gagal TG Userbot: A wait of 600 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 20:05:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23403] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 20:10:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23409] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 20:20:50] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 24025] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-08 20:22:00] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 24026] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-08 21:25:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23212] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 21:30:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23218] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 21:35:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23224] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 21:40:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23230] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 21:45:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23236] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 21:50:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23242] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 21:55:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23248] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:00:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23254] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:05:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23260] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:10:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23266] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:15:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23272] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 22:20:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23278] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:25:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23284] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 22:30:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23290] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:35:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23296] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:40:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23302] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:45:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23308] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:50:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23314] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 22:55:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23320] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:00:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23326] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-08 23:05:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23332] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:10:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23338] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:15:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23344] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:20:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23350] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:25:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23356] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:30:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23362] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:35:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23368] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:40:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23374] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:45:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23380] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:50:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23386] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-08 23:55:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23392] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 00:00:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23398] userbot -> Respons API: Gagal TG Userbot: A wait of 599 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 00:05:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23404] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 00:10:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23410] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:25:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23411] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:30:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23417] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:35:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23423] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:40:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23429] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:45:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23435] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:50:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23441] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 01:55:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23447] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:00:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23453] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:05:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23459] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:10:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23465] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:15:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23471] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 02:20:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23477] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:25:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23483] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 02:30:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23489] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:35:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23495] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:40:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23501] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:45:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23507] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:50:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23513] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:55:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23519] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 02:57:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 24027] whatsapp -> Respons API: Sukses Kirim WA | Keputusan DB: sukses
+
+[2026-06-09 03:00:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23525] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 03:05:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23531] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:10:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23537] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:15:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23543] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:20:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23549] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:25:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23555] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:30:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23561] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:35:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23567] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:40:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23573] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:45:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23579] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:50:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23585] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 03:55:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23591] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 04:00:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23597] userbot -> Respons API: Gagal TG Userbot: A wait of 599 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 04:05:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23603] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 04:10:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23609] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:25:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23412] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:30:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23418] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:35:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23424] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:40:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23430] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:45:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23436] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:50:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23442] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 05:55:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23448] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:00:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23454] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:05:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23460] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:10:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23466] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:15:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23472] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 06:20:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23478] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:25:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23484] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 06:30:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23490] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:35:32] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23496] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:40:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23502] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:45:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23508] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:50:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23514] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 06:55:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23520] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:00:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23526] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 07:05:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23532] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:10:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23538] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:15:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23544] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:20:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23550] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:25:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23556] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:30:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23562] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:35:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23568] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:40:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23574] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:45:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23580] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:50:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23586] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 07:55:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23592] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 08:00:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23598] userbot -> Respons API: Gagal TG Userbot: A wait of 600 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 08:05:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23604] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 08:10:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23610] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:25:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23413] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:30:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23419] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:35:31] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23425] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:40:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23431] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:45:33] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23437] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:50:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23443] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 09:55:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23449] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:00:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23455] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:05:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23461] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:10:34] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23467] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:15:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23473] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 10:20:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23479] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:25:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23485] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 10:30:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23491] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:35:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23497] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:40:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23503] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:45:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23509] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:50:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23515] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 10:55:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23521] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:00:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23527] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 11:05:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23533] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:10:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23539] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:15:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23545] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:20:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23551] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:25:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23557] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:30:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23563] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:35:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23569] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:40:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23575] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:45:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23581] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:50:29] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23587] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 11:55:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23593] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 12:00:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23599] userbot -> Respons API: Gagal TG Userbot: A wait of 600 seconds is required before sending another message in this chat (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 12:05:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23605] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 12:10:30] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23611] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:25:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23414] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:30:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23420] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:35:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23426] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:40:35] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23432] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:45:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23438] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:50:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23444] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 13:55:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23450] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:00:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23456] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:05:36] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23462] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:10:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23468] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:15:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23474] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 14:20:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23480] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:25:37] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23486] userbot -> Respons API: Gagal TG Userbot: 400: TOPIC_CLOSED (caused by messages.SendMedia) | Keputusan DB: gagal
+
+[2026-06-09 14:30:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23492] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:35:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23498] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses
+
+[2026-06-09 14:40:28] CRON JALAN (SUPER HYBRID)
+-> Ditemukan 1 antrean pesan.
+[ID: 23504] userbot -> Respons API: Sukses Kirim Telegram Userbot | Keputusan DB: sukses

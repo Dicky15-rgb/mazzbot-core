@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camlets Tool KC</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 100%; max-width: 320px; text-align: center; }
+        h3 { color: #003366; margin-top: 0; }
+        input[type="text"], input[type="tel"] { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #25D366; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin-bottom: 10px; }
+        .copy-btn { background-color: #0056b3; }
+        #linkResult { font-size: 12px; color: #666; word-break: break-all; margin-top: 15px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h3>Bypass Scan Barcode</h3>
+    <p style="font-size: 13px; color: #555;">Kirim link ini ke WA Konsumen agar mereka tinggal klik, tanpa perlu scan.</p>
+    
+    <input type="text" id="kodeKC" value="bgrariq100106" placeholder="Kode Kawan Camel">
+    
+    <!-- Opsional: Jika ingin langsung kirim ke WA target -->
+    <input type="tel" id="nomorTarget" placeholder="No WA Target (Opsional, ex: 628...)">
+
+    <button onclick="kirimKeTarget()">Kirim Link ke WA Target</button>
+    <button class="copy-btn" onclick="copyLink()">Copy Link Saja</button>
+
+    <div id="linkResult"></div>
+</div>
+
+<script>
+    function getWaLink() {
+        var kodeKC = document.getElementById("kodeKC").value.trim();
+        var phoneBot = "6285121334326";
+        var text = "Hi Camlets, gue baru aja ketemu Kawan Camel. (" + kodeKC + ")";
+        return "https://wa.me/" + phoneBot + "?text=" + encodeURIComponent(text);
+    }
+
+    function kirimKeTarget() {
+        var nomorTarget = document.getElementById("nomorTarget").value.trim();
+        var linkClaim = getWaLink();
+        var pesanPengantar = "Halo Kak! Silakan klik link verifikasi ini ya agar hadiahnya bisa diproses: " + linkClaim;
+        
+        if (nomorTarget !== "") {
+            // Langsung buka WA teman Anda untuk kirim pesan ke nomor target
+            window.location.href = "https://wa.me/" + nomorTarget + "?text=" + encodeURIComponent(pesanPengantar);
+        } else {
+            alert("Masukkan Nomor WA Target dulu.");
+        }
+    }
+
+    function copyLink() {
+        var linkClaim = getWaLink();
+        navigator.clipboard.writeText(linkClaim).then(() => {
+            var res = document.getElementById("linkResult");
+            res.style.display = "block";
+            res.innerHTML = "<b>Link Tercopy!</b><br>Silakan paste di chat WA konsumen.<br>" + linkClaim;
+        });
+    }
+</script>
+
+</body>
+</html>

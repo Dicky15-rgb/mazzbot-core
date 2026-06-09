@@ -1,0 +1,6 @@
+{
+    "require": {
+        "google/apiclient": "^2.15.0",
+        "pusher/pusher-php-server": "^7.2"
+    }
+}

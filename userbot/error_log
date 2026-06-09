@@ -1,0 +1,20 @@
+[21-Apr-2026 06:48:02 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: danog\MadelineProto\API::__construct(): Argument #2 ($settings) must be of type ?danog\MadelineProto\SettingsAbstract, array given, called in /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php on line 29 and defined in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php:182
+Stack trace:
+#0 /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php(29): danog\MadelineProto\API->__construct()
+#1 {main}
+  thrown in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php on line 182
+[21-Apr-2026 06:59:02 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: danog\MadelineProto\API::__construct(): Argument #2 ($settings) must be of type ?danog\MadelineProto\SettingsAbstract, array given, called in /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php on line 42 and defined in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php:182
+Stack trace:
+#0 /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php(42): danog\MadelineProto\API->__construct()
+#1 {main}
+  thrown in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php on line 182
+[21-Apr-2026 07:04:02 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: danog\MadelineProto\API::__construct(): Argument #2 ($settings) must be of type ?danog\MadelineProto\SettingsAbstract, array given, called in /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php on line 42 and defined in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php:182
+Stack trace:
+#0 /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php(42): danog\MadelineProto\API->__construct()
+#1 {main}
+  thrown in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php on line 182
+[21-Apr-2026 07:09:02 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: danog\MadelineProto\API::__construct(): Argument #2 ($settings) must be of type ?danog\MadelineProto\SettingsAbstract, array given, called in /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php on line 39 and defined in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php:182
+Stack trace:
+#0 /home/dqsj7974/public_html/botautoposting.my.id/userbot/kirim_userbot.php(39): danog\MadelineProto\API->__construct()
+#1 {main}
+  thrown in phar:///home/dqsj7974/public_html/botautoposting.my.id/madeline-8.6.5.phar/vendor/danog/madelineproto/src/API.php on line 182

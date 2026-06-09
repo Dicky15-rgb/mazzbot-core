@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MazzBot - Telegram Auto Joiner</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f7f6; padding: 20px; }
+        .container { max-width: 600px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); margin: auto; }
+        input, button { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { background: #0088cc; color: white; border: none; cursor: pointer; font-weight: bold; }
+        button:hover { background: #006699; }
+        .btn-join { background: #28a745; }
+        .btn-join:hover { background: #218838; }
+        textarea { width: 100%; padding: 10px; border: 1px solid #ccc; background: #222; color: #0f0; border-radius: 5px; font-family: monospace; resize: none; box-sizing: border-box;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🤖 MazzBot - Userbot Control</h2>
+        
+        <label>API ID:</label>
+        <input type="text" id="apiId" value="24320158">
+        
+        <label>API HASH:</label>
+        <input type="text" id="apiHash" value="a5c079ec20bd770d4c7a10ded441524f">
+
+        <label>STRING SESSION: (Paste kode panjang di sini)</label>
+        <input type="password" id="session" placeholder="1BQ...">
+        
+        <hr>
+        <h3>🔍 Tahap 1: Scrape Link</h3>
+        <label>Username Grup Target (contoh: @GrupPromosi):</label>
+        <input type="text" id="targetGroup" placeholder="@UsernameGrup">
+        <button onclick="startScrape()">Sedot Link Grup</button>
+
+        <hr>
+        <h3>🚀 Tahap 2: Auto Join</h3>
+        <button class="btn-join" onclick="startJoin()">Mulai Auto Join</button>
+
+        <hr>
+        <h3>Terminal Log:</h3>
+        <textarea id="logBox" rows="10" readonly></textarea>
+    </div>
+
+    <script>
+        async function hitApi(endpoint, bodyData) {
+            const res = await fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(bodyData)
+            });
+            const data = await res.json();
+            alert(data.message);
+        }
+
+        function getInputs() {
+            return {
+                apiId: document.getElementById("apiId").value,
+                apiHash: document.getElementById("apiHash").value,
+                session: document.getElementById("session").value,
+                targetGroup: document.getElementById("targetGroup").value
+            };
+        }
+
+        function startScrape() {
+            const data = getInputs();
+            if(!data.session || !data.targetGroup) return alert("Session dan Grup Target harus diisi!");
+            hitApi('/api/scrape', data);
+        }
+
+        function startJoin() {
+            const data = getInputs();
+            if(!data.session) return alert("Session harus diisi!");
+            hitApi('/api/autojoin', data);
+        }
+
+        // Auto-refresh Log setiap 2 detik
+        setInterval(async () => {
+            const res = await fetch('/api/logs');
+            const text = await res.text();
+            const logBox = document.getElementById("logBox");
+            if (logBox.value !== text) {
+                logBox.value = text;
+                logBox.scrollTop = logBox.scrollHeight; // Auto scroll ke bawah
+            }
+        }, 2000);
+    </script>
+</body>
+</html>
